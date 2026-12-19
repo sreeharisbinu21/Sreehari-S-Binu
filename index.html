@@ -1,0 +1,581 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sreehari S Binu | Official Actor Portfolio</title>
+
+<meta name="description" content="Sreehari S Binu - Aspiring Actor, Performer and Storyteller.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --gold: #d5b36a;
+    --black: #080808;
+    --grey: #aaa;
+}
+
+body {
+    background: var(--black);
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+}
+
+/* NAVIGATION */
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 23px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(8,8,8,.88);
+    backdrop-filter: blur(12px);
+    z-index: 100;
+    border-bottom: 1px solid rgba(213,179,106,.15);
+}
+
+.logo {
+    font-family: 'Cinzel', serif;
+    font-size: 23px;
+    color: var(--gold);
+    letter-spacing: 3px;
+}
+
+nav .links {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 10px;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 130px 10%;
+
+    background:
+    linear-gradient(90deg,
+    #080808 5%,
+    rgba(8,8,8,.85) 40%,
+    rgba(8,8,8,.25) 100%),
+
+    url('https://raw.githubusercontent.com/sreeharisbinu21/Sreehari-S-Binu/main/931392411_18138441781829905_2752081815338804738_n.heic.jpg')
+    center 35% / cover no-repeat;
+
+    position: relative;
+}
+
+.hero-content {
+    max-width: 800px;
+    animation: appear 1.5s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.subtitle {
+    color: var(--gold);
+    letter-spacing: 7px;
+    font-size: 11px;
+    margin-bottom: 30px;
+}
+
+.hero h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(48px, 9vw, 105px);
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: 3px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero-description {
+    margin-top: 28px;
+    color: #eee;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.gold-line {
+    width: 85px;
+    height: 2px;
+    background: var(--gold);
+    margin-top: 35px;
+}
+
+.instagram-btn {
+    display: inline-block;
+    margin-top: 38px;
+    padding: 16px 28px;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 2px;
+    transition: .4s;
+}
+
+.instagram-btn:hover {
+    background: var(--gold);
+    color: black;
+}
+
+/* COMMON SECTIONS */
+
+section {
+    padding: 110px 10%;
+}
+
+.section-label {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.section-title {
+    font-family: 'Cinzel', serif;
+    font-weight: 400;
+    font-size: clamp(30px, 5vw, 45px);
+    margin-bottom: 35px;
+}
+
+/* ABOUT */
+
+.about-section {
+    background: #0c0c0c;
+}
+
+.about-content {
+    max-width: 850px;
+    color: #aaa;
+    font-size: 14px;
+    line-height: 2.2;
+}
+
+.about-content strong {
+    color: var(--gold);
+    font-weight: 500;
+}
+
+/* CINEMATIC QUOTE */
+
+.quote-section {
+    text-align: center;
+    padding: 100px 12%;
+    background: #111;
+}
+
+.quote {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(22px, 4vw, 37px);
+    line-height: 1.8;
+    color: #ddd;
+}
+
+.quote span {
+    color: var(--gold);
+}
+
+/* ACTING SKILLS */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
+}
+
+.skill-card {
+    padding: 35px 20px;
+    border: 1px solid #292929;
+    text-align: center;
+    color: var(--gold);
+    font-family: 'Cinzel', serif;
+    font-size: 15px;
+    transition: .4s;
+}
+
+.skill-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-7px);
+    background: #111;
+}
+
+/* GALLERY */
+
+.gallery-section {
+    background: #0c0c0c;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    filter: grayscale(25%);
+    transition: .5s;
+}
+
+.gallery img:hover {
+    filter: grayscale(0);
+    transform: scale(1.025);
+}
+
+/* CONTACT */
+
+.contact-section {
+    text-align: center;
+}
+
+.contact-description {
+    color: #aaa;
+    font-size: 13px;
+    line-height: 2;
+    margin-bottom: 30px;
+}
+
+.contact-link {
+    display: inline-block;
+    margin: 10px;
+    color: var(--gold);
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+.contact-link:hover {
+    color: white;
+}
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid #222;
+    padding: 35px 10%;
+    text-align: center;
+    color: #777;
+    font-size: 10px;
+    letter-spacing: 3px;
+    line-height: 2;
+}
+
+footer span {
+    color: var(--gold);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 650px) {
+
+    nav {
+        padding: 20px 5%;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    nav .links {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .hero {
+        padding: 120px 7%;
+        background-position: 60% center;
+    }
+
+    .hero-description {
+        letter-spacing: 2px;
+        line-height: 2;
+    }
+
+    section {
+        padding: 80px 7%;
+    }
+
+    .gallery img {
+        height: 300px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+
+    <div class="logo">SSB.</div>
+
+    <div class="links">
+        <a href="#about">ABOUT</a>
+        <a href="#craft">CRAFT</a>
+        <a href="#gallery">GALLERY</a>
+        <a href="#contact">CONTACT</a>
+    </div>
+
+</nav>
+
+
+<!-- HERO -->
+
+<header class="hero">
+
+    <div class="hero-content">
+
+        <div class="subtitle">
+            THE JOURNEY BEGINS
+        </div>
+
+        <h1>
+            SREEHARI<br>
+            <span>S BINU</span>
+        </h1>
+
+        <p class="hero-description">
+            ASPIRING ACTOR · PERFORMER · STORYTELLER
+        </p>
+
+        <div class="gold-line"></div>
+
+        <a class="instagram-btn"
+           href="https://www.instagram.com/sree_.hari_s/"
+           target="_blank"
+           rel="noopener noreferrer">
+
+           FOLLOW THE JOURNEY ↗
+
+        </a>
+
+    </div>
+
+</header>
+
+
+<!-- ABOUT -->
+
+<section id="about" class="about-section">
+
+    <div class="section-label">
+        01 / INTRODUCTION
+    </div>
+
+    <h2 class="section-title">
+        The Artist
+    </h2>
+
+    <div class="about-content">
+
+        Every face has an expression.
+        Every character has a story.
+        Every story deserves to be told.
+
+        <br><br>
+
+        I am <strong>Sreehari S Binu</strong>,
+        an aspiring actor with a passion for cinema,
+        performance and storytelling.
+
+        <br><br>
+
+        I believe acting is more than simply performing
+        a role. It is about understanding emotions,
+        exploring different personalities and bringing
+        characters to life.
+
+        <br><br>
+
+        Every opportunity is a new experience.
+        Every character is a new journey.
+
+        <br><br>
+
+        <strong>This is where my story begins.</strong>
+
+    </div>
+
+</section>
+
+
+<!-- CINEMATIC QUOTE -->
+
+<section class="quote-section">
+
+    <p class="quote">
+
+        "Dream beyond the frame.<br>
+
+        <span>Perform beyond expectations.</span>"
+
+    </p>
+
+</section>
+
+
+<!-- CRAFT -->
+
+<section id="craft">
+
+    <div class="section-label">
+        02 / WHAT I DO
+    </div>
+
+    <h2 class="section-title">
+        The Craft
+    </h2>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">Acting</div>
+
+        <div class="skill-card">Expression</div>
+
+        <div class="skill-card">Character Performance</div>
+
+        <div class="skill-card">Storytelling</div>
+
+        <div class="skill-card">Screen Presence</div>
+
+        <div class="skill-card">Improvisation</div>
+
+    </div>
+
+</section>
+
+
+<!-- GALLERY -->
+
+<section id="gallery" class="gallery-section">
+
+    <div class="section-label">
+        03 / PHOTOGRAPHY
+    </div>
+
+    <h2 class="section-title">
+        On Camera
+    </h2>
+
+    <div class="gallery">
+
+        <img
+        src="https://raw.githubusercontent.com/sreeharisbinu21/Sreehari-S-Binu/main/931392411_18138441781829905_2752081815338804738_n.heic.jpg"
+        alt="Sreehari S Binu portrait">
+
+        <img
+        src="photo2.jpg"
+        alt="Sreehari portrait two"
+        onerror="this.style.display='none'">
+
+        <img
+        src="photo3.jpg"
+        alt="Sreehari portrait three"
+        onerror="this.style.display='none'">
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact-section">
+
+    <div class="section-label">
+        04 / GET IN TOUCH
+    </div>
+
+    <h2 class="section-title">
+        Let's Create Something
+    </h2>
+
+    <p class="contact-description">
+
+        Open to acting opportunities, auditions
+        and creative collaborations.
+
+        <br>
+
+        Every great journey starts with an opportunity.
+
+    </p>
+
+    <a class="contact-link"
+       href="https://www.instagram.com/sree_.hari_s/"
+       target="_blank"
+       rel="noopener noreferrer">
+
+       INSTAGRAM ↗
+
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    © 2026 <span>SREEHARI S BINU</span>
+
+    <br>
+
+    ACTOR PORTFOLIO · ALL RIGHTS RESERVED
+
+</footer>
+
+</body>
+</html>
