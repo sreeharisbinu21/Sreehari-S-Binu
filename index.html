@@ -292,11 +292,70 @@ section {
     outline: none;
 }
 
+/* INSPIRATION */
+
+.inspiration-section {
+    background: #0c0c0c;
+}
+
+.inspiration-card {
+    display: grid;
+    grid-template-columns: minmax(260px, 420px) 1fr;
+    gap: 50px;
+    align-items: center;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+.inspiration-image {
+    border: 1px solid rgba(213,179,106,.3);
+    padding: 10px;
+    background: #080808;
+    transition: .4s;
+}
+
+.inspiration-image:hover {
+    border-color: var(--gold);
+}
+
+.inspiration-image img {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    display: block;
+    filter: grayscale(15%);
+    transition: .5s;
+}
+
+.inspiration-image:hover img {
+    filter: grayscale(0);
+}
+
+.inspiration-text h3 {
+    font-family: 'Cinzel', serif;
+    font-weight: 400;
+    font-size: clamp(24px, 3.5vw, 34px);
+    color: var(--gold);
+    margin-bottom: 22px;
+    line-height: 1.4;
+}
+
+.inspiration-text p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 2.2;
+}
+
+.inspiration-text strong {
+    color: white;
+    font-weight: 500;
+}
+
 /* CONTACT */
 
 .contact-section {
     text-align: center;
-    background: #0c0c0c;
+    background: var(--black);
 }
 
 .contact-description {
@@ -337,6 +396,17 @@ footer span {
 }
 
 /* MOBILE RESPONSIVE */
+
+@media(max-width: 768px) {
+    .inspiration-card {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .inspiration-image img {
+        height: 360px;
+    }
+}
 
 @media(max-width: 650px) {
 
@@ -392,6 +462,7 @@ footer span {
         <a href="#craft">CRAFT</a>
         <a href="#gallery">GALLERY</a>
         <a href="#showreel">SHOWREEL</a>
+        <a href="#inspiration">INSPIRATION</a>
         <a href="#contact">CONTACT</a>
     </div>
 
@@ -579,12 +650,44 @@ footer span {
 </section>
 
 
+<!-- INSPIRATION -->
+
+<section id="inspiration" class="inspiration-section">
+
+    <div class="section-label">
+        05 / INSPIRATION
+    </div>
+
+    <h2 class="section-title">
+        My Inspiration
+    </h2>
+
+    <div class="inspiration-card">
+        <div class="inspiration-image">
+            <img
+            src="https://raw.githubusercontent.com/sreeharisbinu21/Sreehari-S-Binu/main/774970377_18121279864829905_4503232604276470903_n.heic.jpg"
+            alt="One of the best actors I have ever met">
+        </div>
+        <div class="inspiration-text">
+            <h3>"One of the best actors I have ever met."</h3>
+            <p>
+                Every journey needs a spark—someone whose passion, craft, and presence leave a lasting impression.
+                <br><br>
+                Meeting her reminded me why I fell in love with acting in the first place. <strong>She is truly my inspiration</strong>, and her dedication to the art pushes me to grow, dream bigger, and give my very best to every role.
+            </p>
+            <div class="gold-line"></div>
+        </div>
+    </div>
+
+</section>
+
+
 <!-- CONTACT -->
 
 <section id="contact" class="contact-section">
 
     <div class="section-label">
-        05 / GET IN TOUCH
+        06 / GET IN TOUCH
     </div>
 
     <h2 class="section-title">
