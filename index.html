@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -267,10 +266,37 @@ section {
     transform: scale(1.025);
 }
 
+/* SHOWREEL / VIDEO */
+
+.showreel-section {
+    background: var(--black);
+}
+
+.video-container {
+    max-width: 900px;
+    margin: 0 auto;
+    border: 1px solid rgba(213,179,106,.3);
+    background: #000;
+    padding: 10px;
+    transition: .4s;
+}
+
+.video-container:hover {
+    border-color: var(--gold);
+}
+
+.video-container video {
+    width: 100%;
+    max-height: 600px;
+    display: block;
+    outline: none;
+}
+
 /* CONTACT */
 
 .contact-section {
     text-align: center;
+    background: #0c0c0c;
 }
 
 .contact-description {
@@ -365,6 +391,7 @@ footer span {
         <a href="#about">ABOUT</a>
         <a href="#craft">CRAFT</a>
         <a href="#gallery">GALLERY</a>
+        <a href="#showreel">SHOWREEL</a>
         <a href="#contact">CONTACT</a>
     </div>
 
@@ -530,12 +557,34 @@ footer span {
 </section>
 
 
+<!-- SHOWREEL -->
+
+<section id="showreel" class="showreel-section">
+
+    <div class="section-label">
+        04 / SHOWREEL
+    </div>
+
+    <h2 class="section-title">
+        In Motion
+    </h2>
+
+    <div class="video-container">
+        <video controls playsinline preload="metadata" poster="https://raw.githubusercontent.com/sreeharisbinu21/Sreehari-S-Binu/main/931392411_18138441781829905_2752081815338804738_n.heic.jpg">
+            <source src="https://raw.githubusercontent.com/sreeharisbinu21/Sreehari-S-Binu/main/AQMeIV8Qi0fVZ0h3zy-JB93RazOFc16AdlhwZzfgiYZ3VjSKyLjjzYPp3sryyyWUMmWE0F1ixziM8afXQP4DxDYNPrGXRIdi2l9syZ4.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+</section>
+
+
 <!-- CONTACT -->
 
 <section id="contact" class="contact-section">
 
     <div class="section-label">
-        04 / GET IN TOUCH
+        05 / GET IN TOUCH
     </div>
 
     <h2 class="section-title">
